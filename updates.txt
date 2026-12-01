@@ -1,5 +1,21 @@
 ;aiu;
 
+[2.14.8.0]
+Name = Lotus AI Windows Agent
+ProductVersion = 2.14.8.0
+URL = https://github.com/LotusAI/windows-agent-releases/releases/download/v2.14.8.0/LotusAI-WindowsAgent-x64-2.14.8.0-update.msi
+Size = 11745792
+SHA256 = A097163F2D4F9E8BCB7C1B4BAB1F379B77FE3B565AE6017BBAAA0F25784CC68F
+MD5 = 9b4534e9744bc2d8d97832eb8801e6ed
+ServerFileName = LotusAI-WindowsAgent-x64-2.14.8.0-update.msi
+Flags = Os64|Advertises|SilentInstall
+RegistryKey = HKUD\Software\Lotus AI Pty Ltd\Lotus AI Windows Agent\Version
+Version = 2.14.8.0
+CommandLine = /qn MSIRMSHUTDOWN=1
+NoGUICommandLineSwitch = /qn MSIRMSHUTDOWN=1
+AutoCloseApplication = [APPDIR]LotusAIAgent.exe
+Description = Check for updates every 15 minutes.
+
 [2.14.7.0]
 Name = Lotus AI Windows Agent
 ProductVersion = 2.14.7.0
